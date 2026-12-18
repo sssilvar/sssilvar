@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Santiago
 
-<!--
-**sssilvar/sssilvar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Scientist · MLOps · Biomedical & Electronic Engineer**
 
-Here are some ideas to get you started:
+I work across data science and machine learning, with interests in federated learning, imaging and genetics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Explore
+
+- [FLamby](https://github.com/owkin/FLamby) — a federated learning playground with real-world datasets.
+- [Fed-BioMed](https://github.com/fedbiomed/fedbiomed) — collaborative learning for biomedical research.
+- [fedcombat](https://github.com/sssilvar/fedcombat) — federated batch-effects harmonisation.
+- [vv](https://github.com/sssilvar/vv) — a mesh, scalar and cell-data viewer.
+
+[Website](https://sssilvar.github.io/) · Explore the pinned repositories below
